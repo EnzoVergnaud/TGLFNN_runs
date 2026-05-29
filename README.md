@@ -1,0 +1,7 @@
+- Code: JINTRAC
+- JETTO version: 37.0.0 (EFGW)
+- Shot/Scenario: WEST L-mode long pulse #57757 DOI 10.1088/1741-4326/adc7c7
+- Transport model: TGLF/ TGLFNN
+- Simulated time window: [84.5, 87.5]
+- Additional transport: Gaussian for particle, electorn heat, ion heat with 5e3cm²/s, width=0.2 , centered $\rho_{tor,N}=0$
+- No sawtooth model
