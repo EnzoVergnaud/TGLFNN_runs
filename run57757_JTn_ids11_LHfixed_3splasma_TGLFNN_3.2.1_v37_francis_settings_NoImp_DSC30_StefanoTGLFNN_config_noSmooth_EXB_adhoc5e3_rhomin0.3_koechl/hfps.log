@@ -1,0 +1,14 @@
+2026-05-18T16:12:55 INFO: Read HFPS launch configuration from /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/hfps.launch
+2026-05-18T16:12:55 INFO: Creating HFPS run based on launch configuration
+2026-05-18T16:12:55 INFO: Selected I/O: IMAS
+2026-05-18T16:12:55 INFO: Selected models: jetto
+2026-05-18T16:12:55 INFO: Starting HFPS run in /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+2026-05-18T16:12:55 INFO: Registering available HFPS plugins
+2026-05-18T16:12:55 INFO: Launched MUSCLE3 Manager
+2026-05-18T16:12:59 INFO: Launched IMAS workflow driver
+2026-05-18T16:12:59 INFO: Launched model jetto
+2026-05-18T16:12:59 INFO: Waiting for HFPS run to complete...
+2026-05-19T03:04:25 INFO: MUSCLE3 Manager completed
+2026-05-19T03:04:25 INFO: IMAS workflow driver completed
+2026-05-19T03:04:25 INFO: jetto completed
+2026-05-19T03:04:25 INFO: HFPS run has completed successfully!

@@ -1,0 +1,15 @@
+ERROR:root:b'al_begin_dataentry_action: [ALBackendException = HDF5 master file not found: /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_'
+WARNING:hfps:IDS output database does not exist; creating new database instead
+INFO:hfps:IMAS Driver started
+INFO:hfps:IMAS workflow configuration parameters:
+INFO:hfps:     tstart         = 84.5
+INFO:hfps:     tend           = 87.5
+INFO:hfps:     shot,run(in)   = 57757, 1
+INFO:hfps:     machine(in)    = west
+INFO:hfps:     user(in)       = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+INFO:hfps:     shot,run(out)  = 57757, 2
+INFO:hfps:     machine(out)   = west
+INFO:hfps:     user(out)      = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+INFO:hfps:     replace IDS    = False
+INFO:hfps:     components     = ['IDSIN', 'JETTO', 'IDSOUT']
+INFO:hfps:Successful completion

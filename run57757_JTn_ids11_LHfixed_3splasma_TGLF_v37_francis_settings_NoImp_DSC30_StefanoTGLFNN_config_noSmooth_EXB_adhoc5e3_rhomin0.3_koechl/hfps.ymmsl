@@ -1,0 +1,33 @@
+ymmsl_version: v0.1
+model:
+  name: hfps
+  components:
+    jetto: jetto
+    driver: hfps_driver
+  conduits:
+    driver.driver_core_profiles_out_to_jetto: jetto.jetto_core_profiles_in
+    driver.driver_core_sources_out_to_jetto: jetto.jetto_core_sources_in
+    driver.driver_core_transport_out_to_jetto: jetto.jetto_core_transport_in
+    driver.driver_equilibrium_out_to_jetto: jetto.jetto_equilibrium_in
+    driver.driver_nbi_out_to_jetto: jetto.jetto_nbi_in
+    driver.driver_pellets_out_to_jetto: jetto.jetto_pellets_in
+    driver.driver_pulse_schedule_out_to_jetto: jetto.jetto_pulse_schedule_in
+    driver.driver_controllers_out_to_jetto: jetto.jetto_controllers_in
+    driver.driver_summary_out_to_jetto: jetto.jetto_summary_in
+    driver.driver_transport_solver_numerics_out_to_jetto: jetto.jetto_transport_solver_numerics_in
+    driver.driver_workflow_out_to_jetto: jetto.jetto_workflow_in
+    jetto.jetto_core_profiles_out: driver.driver_core_profiles_in_from_jetto
+    jetto.jetto_core_sources_out: driver.driver_core_sources_in_from_jetto
+    jetto.jetto_core_transport_out: driver.driver_core_transport_in_from_jetto
+    jetto.jetto_equilibrium_out: driver.driver_equilibrium_in_from_jetto
+    jetto.jetto_ntms_out: driver.driver_ntms_in_from_jetto
+    jetto.jetto_summary_out: driver.driver_summary_in_from_jetto
+    jetto.jetto_transport_solver_numerics_out: driver.driver_transport_solver_numerics_in_from_jetto
+    jetto.jetto_workflow_out: driver.driver_workflow_in_from_jetto
+settings:
+  muscle_remote_log_level: INFO
+resources:
+  jetto:
+    threads: 1
+  driver:
+    threads: 1

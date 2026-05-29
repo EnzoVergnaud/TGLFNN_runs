@@ -1,0 +1,15 @@
+*** Using run directory : /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+Not preloading MKL libraries
+mpirun -np 4 /pfs/work/g2sgabri/jintrac/tglfnn-dump/jetto/bin/jetto_imas_mpi.exe 1440
+jetto 2026-05-18 16:13:13.682 INFO: Registered with the manager
+jetto 2026-05-18 16:13:13.683 INFO: Received peer locations and base settings
+jetto 2026-05-18 16:13:13.683 INFO: Connecting to peer driver at [tcp:10.48.0.11:29299,10.41.0.10:29299]
+ Double X-point detected in boundary contour for indices            1 , 
+          81
+jetto 2026-05-19 03:04:20.351 INFO: Deregistered from the manager
+
+real	651m10.498s
+user	0m0.131s
+sys	0m0.682s
+
+... JETTO Completed successfully

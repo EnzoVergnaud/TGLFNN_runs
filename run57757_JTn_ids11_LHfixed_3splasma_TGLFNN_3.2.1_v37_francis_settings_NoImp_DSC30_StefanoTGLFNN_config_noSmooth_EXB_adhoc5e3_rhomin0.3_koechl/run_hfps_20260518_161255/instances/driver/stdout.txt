@@ -1,0 +1,15 @@
+2026-05-18T16:13:00 INFO: Registering available HFPS plugins
+2026-05-18T16:13:00 WARNING: IDS output database does not exist; creating new database instead
+2026-05-18T16:13:20 INFO: IMAS Driver started
+2026-05-18T16:13:20 INFO: IMAS workflow configuration parameters:
+2026-05-18T16:13:20 INFO:      tstart         = 84.5
+2026-05-18T16:13:20 INFO:      tend           = 87.5
+2026-05-18T16:13:20 INFO:      shot,run(in)   = 57757, 1
+2026-05-18T16:13:20 INFO:      machine(in)    = west
+2026-05-18T16:13:20 INFO:      user(in)       = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+2026-05-18T16:13:20 INFO:      shot,run(out)  = 57757, 2
+2026-05-18T16:13:20 INFO:      machine(out)   = west
+2026-05-18T16:13:20 INFO:      user(out)      = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+2026-05-18T16:13:20 INFO:      replace IDS    = False
+2026-05-18T16:13:20 INFO:      components     = ['IDSIN', 'JETTO', 'IDSOUT']
+2026-05-19T03:04:20 INFO: Successful completion

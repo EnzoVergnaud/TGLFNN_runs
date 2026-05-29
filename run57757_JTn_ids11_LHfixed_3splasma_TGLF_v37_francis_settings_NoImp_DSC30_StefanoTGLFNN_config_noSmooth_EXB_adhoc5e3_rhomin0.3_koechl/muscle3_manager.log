@@ -1,0 +1,18 @@
+muscle_manager 2026-05-18 16:11:00,426 INFO    libmuscle.manager.mmp_server: Registered instance driver
+muscle_manager 2026-05-18 16:11:16,258 INFO    libmuscle.manager.mmp_server: Registered instance jetto
+jetto          2026-05-18 16:11:16,263 INFO    jetto: Connecting to peer driver at [tcp:10.48.0.11:14715,10.41.0.10:14715]
+driver         2026-05-18 16:11:19,641 INFO    driver: IMAS Driver started
+driver         2026-05-18 16:11:19,642 INFO    driver: IMAS workflow configuration parameters:
+driver         2026-05-18 16:11:19,642 INFO    driver:      tstart         = 84.5
+driver         2026-05-18 16:11:19,642 INFO    driver:      tend           = 87.5
+driver         2026-05-18 16:11:19,642 INFO    driver:      shot,run(in)   = 57757, 1
+driver         2026-05-18 16:11:19,642 INFO    driver:      machine(in)    = west
+driver         2026-05-18 16:11:19,642 INFO    driver:      user(in)       = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+driver         2026-05-18 16:11:19,643 INFO    driver:      shot,run(out)  = 57757, 2
+driver         2026-05-18 16:11:19,643 INFO    driver:      machine(out)   = west
+driver         2026-05-18 16:11:19,643 INFO    driver:      user(out)      = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+driver         2026-05-18 16:11:19,643 INFO    driver:      replace IDS    = False
+driver         2026-05-18 16:11:19,643 INFO    driver:      components     = ['IDSIN', 'JETTO', 'IDSOUT']
+muscle_manager 2026-05-18 17:25:52,967 INFO    libmuscle.manager.mmp_server: Deregistered instance jetto
+jetto          2026-05-18 17:25:52,969 INFO    jetto: Deregistered from the manager
+muscle_manager 2026-05-18 17:25:53,004 INFO    libmuscle.manager.mmp_server: Deregistered instance driver

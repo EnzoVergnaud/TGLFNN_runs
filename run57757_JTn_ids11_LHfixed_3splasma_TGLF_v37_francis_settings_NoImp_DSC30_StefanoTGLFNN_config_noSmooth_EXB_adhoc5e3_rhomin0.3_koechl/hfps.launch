@@ -1,0 +1,31 @@
+models:
+  jetto:
+    args: -S -I0 -p -xmpi -x64 runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+      /pfs/work/g2sgabri/jintrac/tglfnn-dump/jetto
+    executable: /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLF_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/rjettov
+io: imas
+plugins: [
+  ]
+imas:
+  shot_out: 57757
+  components:
+  - IDSIN
+  - JETTO
+  - IDSOUT
+  user_in: imasdb
+  machine_in: west
+  replace: false
+  active: {
+    }
+  triggers: {
+    }
+  tend: 87.5
+  machine_out: west
+  run_out: 2
+  tstart: 84.5
+  intervals: {
+    }
+  run_in: 1
+  user_out: imasdb
+  shot_in: 57757
+

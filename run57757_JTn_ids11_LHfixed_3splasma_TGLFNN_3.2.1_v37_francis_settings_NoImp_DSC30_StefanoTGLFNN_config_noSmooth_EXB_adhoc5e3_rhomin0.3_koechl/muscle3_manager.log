@@ -1,0 +1,18 @@
+muscle_manager 2026-05-18 16:13:00,588 INFO    libmuscle.manager.mmp_server: Registered instance driver
+muscle_manager 2026-05-18 16:13:13,681 INFO    libmuscle.manager.mmp_server: Registered instance jetto
+jetto          2026-05-18 16:13:13,683 INFO    jetto: Connecting to peer driver at [tcp:10.48.0.11:29299,10.41.0.10:29299]
+driver         2026-05-18 16:13:20,485 INFO    driver: IMAS Driver started
+driver         2026-05-18 16:13:20,485 INFO    driver: IMAS workflow configuration parameters:
+driver         2026-05-18 16:13:20,486 INFO    driver:      tstart         = 84.5
+driver         2026-05-18 16:13:20,486 INFO    driver:      tend           = 87.5
+driver         2026-05-18 16:13:20,486 INFO    driver:      shot,run(in)   = 57757, 1
+driver         2026-05-18 16:13:20,486 INFO    driver:      machine(in)    = west
+driver         2026-05-18 16:13:20,486 INFO    driver:      user(in)       = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+driver         2026-05-18 16:13:20,486 INFO    driver:      shot,run(out)  = 57757, 2
+driver         2026-05-18 16:13:20,486 INFO    driver:      machine(out)   = west
+driver         2026-05-18 16:13:20,486 INFO    driver:      user(out)      = /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl/imasdb
+driver         2026-05-18 16:13:20,486 INFO    driver:      replace IDS    = False
+driver         2026-05-18 16:13:20,486 INFO    driver:      components     = ['IDSIN', 'JETTO', 'IDSOUT']
+muscle_manager 2026-05-19 03:04:20,349 INFO    libmuscle.manager.mmp_server: Deregistered instance jetto
+jetto          2026-05-19 03:04:20,351 INFO    jetto: Deregistered from the manager
+muscle_manager 2026-05-19 03:04:20,433 INFO    libmuscle.manager.mmp_server: Deregistered instance driver

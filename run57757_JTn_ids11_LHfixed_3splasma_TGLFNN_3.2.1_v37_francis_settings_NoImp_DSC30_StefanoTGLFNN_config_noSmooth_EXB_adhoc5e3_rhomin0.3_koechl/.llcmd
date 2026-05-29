@@ -1,0 +1,20 @@
+#!/bin/sh
+#SBATCH -J jetto.runTGLFNN_benchmark57757koechl.run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+#SBATCH -D /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+#SBATCH -i /dev/null
+#SBATCH -o ll.out
+#SBATCH -e ll.err
+#SBATCH -p gw
+
+
+
+
+#SBATCH --no-requeue
+#SBATCH -t 24:0:00
+#SBATCH --mem=32G
+#SBATCH -N 1
+#SBATCH -n 4
+
+cd /pfs/work/g2evergn/jetto/runs/runTGLFNN_benchmark57757koechl/run57757_JTn_ids11_LHfixed_3splasma_TGLFNN_3.2.1_v37_francis_settings_NoImp_DSC30_StefanoTGLFNN_config_noSmooth_EXB_adhoc5e3_rhomin0.3_koechl
+hfps run -l hfps.log --log-level info
+

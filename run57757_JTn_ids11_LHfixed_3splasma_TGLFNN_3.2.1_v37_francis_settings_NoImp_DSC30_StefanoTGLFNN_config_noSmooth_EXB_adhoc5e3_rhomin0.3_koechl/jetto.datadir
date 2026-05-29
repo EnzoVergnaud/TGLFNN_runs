@@ -1,0 +1,21 @@
+Symbolic:  /pfs/work/g2sgabri/jintrac/tglfnn-dump/data
+Absolute:  /pfs/work/g2sgabri/jintrac/tglfnn-dump/data
+
+adf11 -> /pfs/work/g2fjc/JINTRAC/deps/default/data/adas_git/adas_v1.3/adf11
+adf11_bundled -> /pfs/work/g2fjc/JINTRAC/deps/default/data/adas_git/adas_v1.3/adf11
+adf21 -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/adf21
+bmstop -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/bmstop
+bmstop8 -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/bmstop8
+ionatom -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/ionatom
+linrad -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/linrad
+eirenedatadir -> /pfs/work/g2fjc/JINTRAC/deps/default/data/eirenedata1
+eirenedatadir_v1.0 -> /pfs/work/g2fjc/JINTRAC/deps/default/data/eirenedata1
+eirenedatadir_v2.0 -> /pfs/work/g2fjc/JINTRAC/deps/default/data/eirenedata2
+eirenedatadir_iter -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/libs/eirene/Database
+edge2d -> /pfs/work/g2sgabri/jintrac/tglfnn-dump/data/edge2d
+helena_bin -> /pfs/work/g2fjc/cmg/jams/37.0.0/depot/helena/bin
+mishka_bin -> /pfs/work/g2fjc/cmg/jams/37.0.0/depot/mishka/bin/mishka
+castor_bin -> /pfs/work/g2fjc/cmg/jams/37.0.0/depot/mishka/bin/castor
+TGLFNN-UKAEA -> /pfs/work/g2fjc/tglfnn/TGLFNN-UKAEA
+TGLFNN-GA -> /pfs/work/g2fjc/tglfnn/TGLFNN-GA
+GP-MODELS ->
