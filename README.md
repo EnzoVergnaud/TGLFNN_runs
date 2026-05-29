@@ -5,3 +5,4 @@
 - Simulated time window: [84.5, 87.5]
 - Additional transport: Gaussian for particle, electorn heat, ion heat with 5e3cm²/s, width=0.2 , centered $\rho_{tor,N}=0$
 - No sawtooth model
+- TGLFNN limited to 0.3 - 0.85 with $\approx$ 20 radii points in this range
